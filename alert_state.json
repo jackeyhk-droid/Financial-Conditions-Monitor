@@ -1,18 +1,18 @@
 {
-"rrp": {
-"first_seen": "2026-06-22",
-"last_seen": "2026-12-09"
-},
 "dollar": {
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-09"
-},
-"disp_extreme": {
-"first_seen": "2026-06-22",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
 },
 "gauge_tight": {
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-09"
+"last_seen": "2026-12-10"
+},
+"disp_extreme": {
+"first_seen": "2026-06-22",
+"last_seen": "2026-12-10"
+},
+"rrp": {
+"first_seen": "2026-06-22",
+"last_seen": "2026-12-10"
 }
 }
