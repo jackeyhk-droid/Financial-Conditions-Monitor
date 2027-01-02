@@ -1,18 +1,18 @@
 {
-"dollar": {
-"first_seen": "2026-11-17",
+"move_surge": {
+"first_seen": "2027-01-01",
 "last_seen": "2027-01-01"
 },
-"disp_extreme": {
-"first_seen": "2026-06-22",
+"dollar": {
+"first_seen": "2026-11-17",
 "last_seen": "2027-01-01"
 },
 "rrp": {
 "first_seen": "2026-06-22",
 "last_seen": "2027-01-01"
 },
-"move_surge": {
-"first_seen": "2027-01-01",
+"disp_extreme": {
+"first_seen": "2026-06-22",
 "last_seen": "2027-01-01"
 }
 }
